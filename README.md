@@ -1,5 +1,7 @@
 # qlora-slang-to-sql
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Zereru158/qlora-slang-to-sql/blob/main/notebooks/qlora_slang_to_sql.ipynb)
+
 Fine-tuning `Qwen/Qwen2.5-1.5B-Instruct` with 4-bit QLoRA (`r=16`, `alpha=32`) to turn messy Polish/English logistics slang into SQLite queries.
 
 Adapter weights: [`Mimical/qwen2.5-1.5b-slang-to-sql`](https://huggingface.co/Mimical/qwen2.5-1.5b-slang-to-sql)
