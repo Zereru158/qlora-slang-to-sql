@@ -1,5 +1,6 @@
 .venv/
 .env
+uv.lock
 outputs/
 *.db
 __pycache__/
